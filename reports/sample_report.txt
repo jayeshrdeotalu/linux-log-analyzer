@@ -1,0 +1,32 @@
+LINUX LOG ANALYZER AND SYSTEM HEALTH MONITOR
+================================================
+Generated: 2026-01-15T10:30:00
+Hostname: linux-demo
+OS: Linux 6.8.0-demo
+Overall status: WARNING
+
+SSH AUTHENTICATION
+------------------
+Successful logins: 2
+Failed attempts: 6
+Suspicious IPs: 1
+[WARNING] 192.0.2.10 - 5 failures
+
+SYSTEMD SERVICES
+------------------
+
+SYSTEM HEALTH
+------------------
+Memory: 8000000 KB used / 16000000 KB total (50.0%)
+CPU utilization: 12.5%
+
+TOP 10 MEMORY-CONSUMING PROCESSES
+------------------------------------
+
+FILE PERMISSION AUDIT
+-----------------------
+Files/directories scanned: 42
+
+SUMMARY
+-------
+System requires attention due to warning-level security or resource findings.

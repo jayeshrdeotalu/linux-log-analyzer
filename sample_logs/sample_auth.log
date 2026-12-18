@@ -1,0 +1,8 @@
+Dec 18 09:12:01 server sshd[1001]: Failed password for invalid user admin from 192.0.2.10 port 54321 ssh2
+Dec 18 09:12:15 server sshd[1002]: Failed password for invalid user admin from 192.0.2.10 port 54322 ssh2
+Dec 18 09:12:30 server sshd[1003]: Failed password for root from 192.0.2.10 port 54323 ssh2
+Dec 18 09:12:45 server sshd[1004]: Failed password for root from 192.0.2.10 port 54324 ssh2
+Dec 18 09:13:01 server sshd[1005]: Failed password for root from 192.0.2.10 port 54325 ssh2
+Dec 18 09:13:15 server sshd[1006]: Failed password for invalid user test from 203.0.113.20 port 60001 ssh2
+Dec 18 09:20:10 server sshd[1007]: Accepted password for student from 198.51.100.15 port 61000 ssh2
+Dec 18 09:21:02 server sshd[1008]: Accepted publickey for ubuntu from 198.51.100.16 port 61001 ssh2

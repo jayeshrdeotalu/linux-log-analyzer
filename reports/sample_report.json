@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-01-15T10:30:00",
+  "hostname": "linux-demo",
+  "os": "Linux 6.8.0-demo",
+  "authentication": {
+    "events": [],
+    "successful_logins": 2,
+    "failed_attempts": 6,
+    "suspicious_ips": [
+      {
+        "source_ip": "192.0.2.10",
+        "failed_attempts": 5,
+        "threshold": 5,
+        "window_minutes": 10,
+        "severity": "WARNING"
+      }
+    ],
+    "missing_logs": []
+  },
+  "suspicious_ips": [
+    {
+      "source_ip": "192.0.2.10",
+      "failed_attempts": 5,
+      "threshold": 5,
+      "window_minutes": 10,
+      "severity": "WARNING"
+    }
+  ],
+  "failed_services": {
+    "failed_services": [],
+    "error": null
+  },
+  "cpu": 12.5,
+  "memory": {
+    "total_kb": 16000000,
+    "available_kb": 8000000,
+    "used_kb": 8000000,
+    "utilization_percent": 50.0
+  },
+  "processes": [],
+  "permission_audit": {
+    "findings": [],
+    "errors": [],
+    "scanned": 42
+  },
+  "overall_status": "WARNING",
+  "summary": "System requires attention due to warning-level security or resource findings."
+}
